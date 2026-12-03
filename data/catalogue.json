@@ -1,0 +1,5127 @@
+[
+  {
+    "id": "cat-dell-lat5530",
+    "categorie": "PC Portable",
+    "marque": "Dell",
+    "modele": "Latitude 5530",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Dell+Latitude+5530+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Ne charge plus ou port USB-C / alimentation instable",
+        "causeProbable": "Connecteur de charge USB-C endommagé ou bloc secteur défectueux",
+        "piecesRecommandees": [
+          {
+            "nom": "Chargeur secteur Dell USB-C 65W d'origine",
+            "reference": "DEL-AC65W-USBC",
+            "prixHT": 42
+          },
+          {
+            "nom": "Batterie interne 4 cellules 58Wh (Type R73TC)",
+            "reference": "DEL-BAT-R73TC",
+            "prixHT": 78.5
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales ou dalle fissurée",
+        "causeProbable": "Dalle LCD IPS 15.6\" FHD brisée ou nappe vidéo eDP sectionnée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 15.6\" Full HD IPS 30 broches antireflet",
+            "reference": "LCD-156-FHD-30P",
+            "prixHT": 94
+          },
+          {
+            "nom": "Nappe vidéo eDP Dell Latitude 5530",
+            "reference": "DEL-EDP-5530",
+            "prixHT": 21
+          }
+        ]
+      },
+      {
+        "symptome": "Ventilateur bruyant, surchauffe et extinction brutale",
+        "causeProbable": "Pâte thermique sèche et blocage du ventilateur CPU par accumulation de poussière",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU Latitude 5530",
+            "reference": "DEL-FAN-5530",
+            "prixHT": 31.5
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (seringue atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-dell-latitude-5430",
+    "categorie": "PC Portable",
+    "marque": "Dell",
+    "modele": "Latitude 5430",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Dell+Latitude+5430+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé Dell Latitude 5430",
+            "reference": "DEL-LATITUD-KB-FR",
+            "prixHT": 64
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité Latitude 5430",
+            "reference": "DEL-LATITUD-BAT",
+            "prixHT": 76
+          }
+        ]
+      },
+      {
+        "symptome": "Démarrage bloqué sur le logo, lenteurs critiques ou disque non détecté",
+        "causeProbable": "SSD NVMe M.2 saturé en secteurs défectueux ou système de fichiers corrompu",
+        "piecesRecommandees": [
+          {
+            "nom": "SSD NVMe M.2 PCIe Gen4 512 Go Pro",
+            "reference": "SSD-NVME-512G4",
+            "prixHT": 59
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-dell-latitude-7430",
+    "categorie": "PC Portable",
+    "marque": "Dell",
+    "modele": "Latitude 7430",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Dell+Latitude+7430+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 14\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 14\" Full HD IPS antireflet (Latitude 7430)",
+            "reference": "DEL-LATITUD-LCD-14",
+            "prixHT": 115.2
+          },
+          {
+            "nom": "Nappe vidéo eDP Dell Latitude 7430",
+            "reference": "DEL-LATITUD-EDP",
+            "prixHT": 25.2
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité Latitude 7430",
+            "reference": "DEL-LATITUD-BAT",
+            "prixHT": 91.2
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur Dell 65W USB-C d'origine",
+            "reference": "DEL-LATITUD-AC65W",
+            "prixHT": 50.4
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) Latitude 7430",
+            "reference": "DEL-LATITUD-PWR-IO",
+            "prixHT": 40.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-dell-xps-13-9315",
+    "categorie": "PC Portable",
+    "marque": "Dell",
+    "modele": "XPS 13 9315",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Dell+XPS+13+9315+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU XPS 13 9315",
+            "reference": "DEL-XPS1393-FAN",
+            "prixHT": 37.8
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Charnière bloquée, coque plastique fissurée à l'ouverture du capot",
+        "causeProbable": "Insert métallique arraché du capot arrière ou charnières grippées",
+        "piecesRecommandees": [
+          {
+            "nom": "Jeu de charnières gauche/droite XPS 13 9315",
+            "reference": "DEL-XPS1393-HINGE",
+            "prixHT": 33.6
+          },
+          {
+            "nom": "Capot arrière LCD (Back Cover) XPS 13 9315",
+            "reference": "DEL-XPS1393-COVER",
+            "prixHT": 57.6
+          }
+        ]
+      },
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé Dell XPS 13 9315",
+            "reference": "DEL-XPS1393-KB-FR",
+            "prixHT": 76.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-dell-xps-15-9520",
+    "categorie": "PC Portable",
+    "marque": "Dell",
+    "modele": "XPS 15 9520",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Dell+XPS+15+9520+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité XPS 15 9520",
+            "reference": "DEL-XPS1595-BAT",
+            "prixHT": 91.2
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 15.6\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 15.6\" Full HD IPS antireflet (XPS 15 9520)",
+            "reference": "DEL-XPS1595-LCD-156",
+            "prixHT": 115.2
+          },
+          {
+            "nom": "Nappe vidéo eDP Dell XPS 15 9520",
+            "reference": "DEL-XPS1595-EDP",
+            "prixHT": 25.2
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur Dell 130W USB-C d'origine",
+            "reference": "DEL-XPS1595-AC130W",
+            "prixHT": 50.4
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) XPS 15 9520",
+            "reference": "DEL-XPS1595-PWR-IO",
+            "prixHT": 40.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-dell-precision-5570",
+    "categorie": "PC Portable",
+    "marque": "Dell",
+    "modele": "Precision 5570",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Dell+Precision+5570+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Démarrage bloqué sur le logo, lenteurs critiques ou disque non détecté",
+        "causeProbable": "SSD NVMe M.2 saturé en secteurs défectueux ou système de fichiers corrompu",
+        "piecesRecommandees": [
+          {
+            "nom": "SSD NVMe M.2 PCIe Gen4 512 Go Pro",
+            "reference": "SSD-NVME-512G4",
+            "prixHT": 59
+          }
+        ]
+      },
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU Precision 5570",
+            "reference": "DEL-PRECISI-FAN",
+            "prixHT": 37.8
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé Dell Precision 5570",
+            "reference": "DEL-PRECISI-KB-FR",
+            "prixHT": 76.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-dell-vostro-3520",
+    "categorie": "PC Portable",
+    "marque": "Dell",
+    "modele": "Vostro 3520",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Dell+Vostro+3520+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur Dell 65W USB-C d'origine",
+            "reference": "DEL-VOSTRO3-AC65W",
+            "prixHT": 42
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) Vostro 3520",
+            "reference": "DEL-VOSTRO3-PWR-IO",
+            "prixHT": 34
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 15.6\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 15.6\" Full HD IPS antireflet (Vostro 3520)",
+            "reference": "DEL-VOSTRO3-LCD-156",
+            "prixHT": 96
+          },
+          {
+            "nom": "Nappe vidéo eDP Dell Vostro 3520",
+            "reference": "DEL-VOSTRO3-EDP",
+            "prixHT": 21
+          }
+        ]
+      },
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU Vostro 3520",
+            "reference": "DEL-VOSTRO3-FAN",
+            "prixHT": 31.5
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-dell-optiplex-7010-tower",
+    "categorie": "Tour PC",
+    "marque": "Dell",
+    "modele": "OptiPlex 7010 Tower",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=Dell+OptiPlex+7010+Tower+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Aucun allumage, voyant d'alimentation éteint ou clignotant ambre/rouge",
+        "causeProbable": "Bloc d'alimentation propriétaire HS suite à surtension secteur ou condensateurs gonflés",
+        "piecesRecommandees": [
+          {
+            "nom": "Bloc d'alimentation Dell 260W 80+ Bronze (OptiPlex 7010 Tower)",
+            "reference": "DEL-OPTIPLE-PSU",
+            "prixHT": 74
+          }
+        ]
+      },
+      {
+        "symptome": "Bruit métallique dans le boîtier, température CPU > 90 °C et arrêt sécurité",
+        "causeProbable": "Ventirad processeur encrassé, ventilateur boîtier grippé et pâte thermique sèche",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventirad CPU compatible Dell OptiPlex 7010 Tower",
+            "reference": "DEL-OPTIPLE-COOLER",
+            "prixHT": 36
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (seringue atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (Dell)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 46
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-dell-optiplex-3000-sff",
+    "categorie": "Tour PC",
+    "marque": "Dell",
+    "modele": "OptiPlex 3000 SFF",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=Dell+OptiPlex+3000+SFF+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (Dell)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 46
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      },
+      {
+        "symptome": "Bruit métallique dans le boîtier, température CPU > 90 °C et arrêt sécurité",
+        "causeProbable": "Ventirad processeur encrassé, ventilateur boîtier grippé et pâte thermique sèche",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventirad CPU compatible Dell OptiPlex 3000 SFF",
+            "reference": "DEL-OPTIPLE-COOLER",
+            "prixHT": 36
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (seringue atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Perte de connexion réseau Ethernet ou port RJ45 non détecté",
+        "causeProbable": "Contrôleur LAN intégré endommagé par surtension ligne ou faux contact RJ45",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte réseau PCIe Gigabit Ethernet Intel Pro",
+            "reference": "NIC-PCIE-1G-INT",
+            "prixHT": 26
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-dell-precision-3660-tower",
+    "categorie": "Tour PC",
+    "marque": "Dell",
+    "modele": "Precision 3660 Tower",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=Dell+Precision+3660+Tower+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Aucun allumage, voyant d'alimentation éteint ou clignotant ambre/rouge",
+        "causeProbable": "Bloc d'alimentation propriétaire HS suite à surtension secteur ou condensateurs gonflés",
+        "piecesRecommandees": [
+          {
+            "nom": "Bloc d'alimentation Dell 550W 80+ Bronze (Precision 3660 Tower)",
+            "reference": "DEL-PRECISI-PSU",
+            "prixHT": 99.9
+          }
+        ]
+      },
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (Dell)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 62.1
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      },
+      {
+        "symptome": "Perte de connexion réseau Ethernet ou port RJ45 non détecté",
+        "causeProbable": "Contrôleur LAN intégré endommagé par surtension ligne ou faux contact RJ45",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte réseau PCIe Gigabit Ethernet Intel Pro",
+            "reference": "NIC-PCIE-1G-INT",
+            "prixHT": 26
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lenovo-t14g3",
+    "categorie": "PC Portable",
+    "marque": "Lenovo",
+    "modele": "ThinkPad T14 Gen 3",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Lenovo+ThinkPad+T14+Gen+3+Hardware+Maintenance+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité ThinkPad T14 Gen 3",
+            "reference": "LEN-THINKPA-BAT",
+            "prixHT": 76
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 14\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 14\" Full HD IPS antireflet (ThinkPad T14 Gen 3)",
+            "reference": "LEN-THINKPA-LCD-14",
+            "prixHT": 96
+          },
+          {
+            "nom": "Nappe vidéo eDP Lenovo ThinkPad T14 Gen 3",
+            "reference": "LEN-THINKPA-EDP",
+            "prixHT": 21
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur Lenovo 65W USB-C d'origine",
+            "reference": "LEN-THINKPA-AC65W",
+            "prixHT": 42
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) ThinkPad T14 Gen 3",
+            "reference": "LEN-THINKPA-PWR-IO",
+            "prixHT": 34
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lenovo-thinkpad-x1-carbon-gen-10",
+    "categorie": "PC Portable",
+    "marque": "Lenovo",
+    "modele": "ThinkPad X1 Carbon Gen 10",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Lenovo+ThinkPad+X1+Carbon+Gen+10+Hardware+Maintenance+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Démarrage bloqué sur le logo, lenteurs critiques ou disque non détecté",
+        "causeProbable": "SSD NVMe M.2 saturé en secteurs défectueux ou système de fichiers corrompu",
+        "piecesRecommandees": [
+          {
+            "nom": "SSD NVMe M.2 PCIe Gen4 512 Go Pro",
+            "reference": "SSD-NVME-512G4",
+            "prixHT": 59
+          }
+        ]
+      },
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU ThinkPad X1 Carbon Gen 10",
+            "reference": "LEN-THINKPA-FAN",
+            "prixHT": 37.8
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé Lenovo ThinkPad X1 Carbon Gen 10",
+            "reference": "LEN-THINKPA-KB-FR",
+            "prixHT": 76.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lenovo-thinkpad-l15-gen-3",
+    "categorie": "PC Portable",
+    "marque": "Lenovo",
+    "modele": "ThinkPad L15 Gen 3",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Lenovo+ThinkPad+L15+Gen+3+Hardware+Maintenance+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur Lenovo 65W USB-C d'origine",
+            "reference": "LEN-THINKPA-AC65W",
+            "prixHT": 42
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) ThinkPad L15 Gen 3",
+            "reference": "LEN-THINKPA-PWR-IO",
+            "prixHT": 34
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 15.6\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 15.6\" Full HD IPS antireflet (ThinkPad L15 Gen 3)",
+            "reference": "LEN-THINKPA-LCD-156",
+            "prixHT": 96
+          },
+          {
+            "nom": "Nappe vidéo eDP Lenovo ThinkPad L15 Gen 3",
+            "reference": "LEN-THINKPA-EDP",
+            "prixHT": 21
+          }
+        ]
+      },
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU ThinkPad L15 Gen 3",
+            "reference": "LEN-THINKPA-FAN",
+            "prixHT": 31.5
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lenovo-thinkpad-p15v-gen-3",
+    "categorie": "PC Portable",
+    "marque": "Lenovo",
+    "modele": "ThinkPad P15v Gen 3",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Lenovo+ThinkPad+P15v+Gen+3+Hardware+Maintenance+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé Lenovo ThinkPad P15v Gen 3",
+            "reference": "LEN-THINKPA-KB-FR",
+            "prixHT": 83.2
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité ThinkPad P15v Gen 3",
+            "reference": "LEN-THINKPA-BAT",
+            "prixHT": 98.8
+          }
+        ]
+      },
+      {
+        "symptome": "Démarrage bloqué sur le logo, lenteurs critiques ou disque non détecté",
+        "causeProbable": "SSD NVMe M.2 saturé en secteurs défectueux ou système de fichiers corrompu",
+        "piecesRecommandees": [
+          {
+            "nom": "SSD NVMe M.2 PCIe Gen4 512 Go Pro",
+            "reference": "SSD-NVME-512G4",
+            "prixHT": 59
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lenovo-thinkbook-15-g4",
+    "categorie": "PC Portable",
+    "marque": "Lenovo",
+    "modele": "ThinkBook 15 G4",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Lenovo+ThinkBook+15+G4+Hardware+Maintenance+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 15.6\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 15.6\" Full HD IPS antireflet (ThinkBook 15 G4)",
+            "reference": "LEN-THINKBO-LCD-156",
+            "prixHT": 96
+          },
+          {
+            "nom": "Nappe vidéo eDP Lenovo ThinkBook 15 G4",
+            "reference": "LEN-THINKBO-EDP",
+            "prixHT": 21
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité ThinkBook 15 G4",
+            "reference": "LEN-THINKBO-BAT",
+            "prixHT": 76
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur Lenovo 65W USB-C d'origine",
+            "reference": "LEN-THINKBO-AC65W",
+            "prixHT": 42
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) ThinkBook 15 G4",
+            "reference": "LEN-THINKBO-PWR-IO",
+            "prixHT": 34
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lenovo-ideapad-5-pro-16",
+    "categorie": "PC Portable",
+    "marque": "Lenovo",
+    "modele": "IdeaPad 5 Pro 16",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Lenovo+IdeaPad+5+Pro+16+Hardware+Maintenance+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU IdeaPad 5 Pro 16",
+            "reference": "LEN-IDEAPAD-FAN",
+            "prixHT": 31.5
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Charnière bloquée, coque plastique fissurée à l'ouverture du capot",
+        "causeProbable": "Insert métallique arraché du capot arrière ou charnières grippées",
+        "piecesRecommandees": [
+          {
+            "nom": "Jeu de charnières gauche/droite IdeaPad 5 Pro 16",
+            "reference": "LEN-IDEAPAD-HINGE",
+            "prixHT": 28
+          },
+          {
+            "nom": "Capot arrière LCD (Back Cover) IdeaPad 5 Pro 16",
+            "reference": "LEN-IDEAPAD-COVER",
+            "prixHT": 48
+          }
+        ]
+      },
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé Lenovo IdeaPad 5 Pro 16",
+            "reference": "LEN-IDEAPAD-KB-FR",
+            "prixHT": 64
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lenovo-yoga-7-14arb7",
+    "categorie": "PC Portable",
+    "marque": "Lenovo",
+    "modele": "Yoga 7 14ARB7",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Lenovo+Yoga+7+14ARB7+Hardware+Maintenance+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité Yoga 7 14ARB7",
+            "reference": "LEN-YOGA714-BAT",
+            "prixHT": 91.2
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 14\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 14\" Full HD IPS antireflet (Yoga 7 14ARB7)",
+            "reference": "LEN-YOGA714-LCD-14",
+            "prixHT": 115.2
+          },
+          {
+            "nom": "Nappe vidéo eDP Lenovo Yoga 7 14ARB7",
+            "reference": "LEN-YOGA714-EDP",
+            "prixHT": 25.2
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur Lenovo 65W USB-C d'origine",
+            "reference": "LEN-YOGA714-AC65W",
+            "prixHT": 50.4
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) Yoga 7 14ARB7",
+            "reference": "LEN-YOGA714-PWR-IO",
+            "prixHT": 40.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lenovo-thinkcentre-m70t-gen-3",
+    "categorie": "Tour PC",
+    "marque": "Lenovo",
+    "modele": "ThinkCentre M70t Gen 3",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=Lenovo+ThinkCentre+M70t+Gen+3+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (Lenovo)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 46
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      },
+      {
+        "symptome": "Bruit métallique dans le boîtier, température CPU > 90 °C et arrêt sécurité",
+        "causeProbable": "Ventirad processeur encrassé, ventilateur boîtier grippé et pâte thermique sèche",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventirad CPU compatible Lenovo ThinkCentre M70t Gen 3",
+            "reference": "LEN-THINKCE-COOLER",
+            "prixHT": 36
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (seringue atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Perte de connexion réseau Ethernet ou port RJ45 non détecté",
+        "causeProbable": "Contrôleur LAN intégré endommagé par surtension ligne ou faux contact RJ45",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte réseau PCIe Gigabit Ethernet Intel Pro",
+            "reference": "NIC-PCIE-1G-INT",
+            "prixHT": 26
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lenovo-thinkcentre-m75q-gen-2",
+    "categorie": "Tour PC",
+    "marque": "Lenovo",
+    "modele": "ThinkCentre M75q Gen 2",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=Lenovo+ThinkCentre+M75q+Gen+2+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Aucun allumage, voyant d'alimentation éteint ou clignotant ambre/rouge",
+        "causeProbable": "Bloc d'alimentation propriétaire HS suite à surtension secteur ou condensateurs gonflés",
+        "piecesRecommandees": [
+          {
+            "nom": "Bloc d'alimentation Lenovo 260W 80+ Bronze (ThinkCentre M75q Gen 2)",
+            "reference": "LEN-THINKCE-PSU",
+            "prixHT": 74
+          }
+        ]
+      },
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (Lenovo)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 46
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      },
+      {
+        "symptome": "Perte de connexion réseau Ethernet ou port RJ45 non détecté",
+        "causeProbable": "Contrôleur LAN intégré endommagé par surtension ligne ou faux contact RJ45",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte réseau PCIe Gigabit Ethernet Intel Pro",
+            "reference": "NIC-PCIE-1G-INT",
+            "prixHT": 26
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lenovo-thinkstation-p360-tower",
+    "categorie": "Tour PC",
+    "marque": "Lenovo",
+    "modele": "ThinkStation P360 Tower",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=Lenovo+ThinkStation+P360+Tower+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Aucun allumage, voyant d'alimentation éteint ou clignotant ambre/rouge",
+        "causeProbable": "Bloc d'alimentation propriétaire HS suite à surtension secteur ou condensateurs gonflés",
+        "piecesRecommandees": [
+          {
+            "nom": "Bloc d'alimentation Lenovo 550W 80+ Bronze (ThinkStation P360 Tower)",
+            "reference": "LEN-THINKST-PSU",
+            "prixHT": 99.9
+          }
+        ]
+      },
+      {
+        "symptome": "Bruit métallique dans le boîtier, température CPU > 90 °C et arrêt sécurité",
+        "causeProbable": "Ventirad processeur encrassé, ventilateur boîtier grippé et pâte thermique sèche",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventirad CPU compatible Lenovo ThinkStation P360 Tower",
+            "reference": "LEN-THINKST-COOLER",
+            "prixHT": 48.6
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (seringue atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (Lenovo)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 62.1
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-prodesk400g9",
+    "categorie": "Tour PC",
+    "marque": "HP",
+    "modele": "ProDesk 400 G9 MT",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+ProDesk+400+G9+MT+Maintenance+and+Service+Guide+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (HP)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 46
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      },
+      {
+        "symptome": "Bruit métallique dans le boîtier, température CPU > 90 °C et arrêt sécurité",
+        "causeProbable": "Ventirad processeur encrassé, ventilateur boîtier grippé et pâte thermique sèche",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventirad CPU compatible HP ProDesk 400 G9 MT",
+            "reference": "HP-PRODESK-COOLER",
+            "prixHT": 36
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (seringue atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Perte de connexion réseau Ethernet ou port RJ45 non détecté",
+        "causeProbable": "Contrôleur LAN intégré endommagé par surtension ligne ou faux contact RJ45",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte réseau PCIe Gigabit Ethernet Intel Pro",
+            "reference": "NIC-PCIE-1G-INT",
+            "prixHT": 26
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-elitebook-840-g9",
+    "categorie": "PC Portable",
+    "marque": "HP",
+    "modele": "EliteBook 840 G9",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+EliteBook+840+G9+Maintenance+and+Service+Guide+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU EliteBook 840 G9",
+            "reference": "HP-ELITEBO-FAN",
+            "prixHT": 37.8
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Charnière bloquée, coque plastique fissurée à l'ouverture du capot",
+        "causeProbable": "Insert métallique arraché du capot arrière ou charnières grippées",
+        "piecesRecommandees": [
+          {
+            "nom": "Jeu de charnières gauche/droite EliteBook 840 G9",
+            "reference": "HP-ELITEBO-HINGE",
+            "prixHT": 33.6
+          },
+          {
+            "nom": "Capot arrière LCD (Back Cover) EliteBook 840 G9",
+            "reference": "HP-ELITEBO-COVER",
+            "prixHT": 57.6
+          }
+        ]
+      },
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé HP EliteBook 840 G9",
+            "reference": "HP-ELITEBO-KB-FR",
+            "prixHT": 76.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-elitebook-860-g9",
+    "categorie": "PC Portable",
+    "marque": "HP",
+    "modele": "EliteBook 860 G9",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+EliteBook+860+G9+Maintenance+and+Service+Guide+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité EliteBook 860 G9",
+            "reference": "HP-ELITEBO-BAT",
+            "prixHT": 91.2
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 16\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 16\" Full HD IPS antireflet (EliteBook 860 G9)",
+            "reference": "HP-ELITEBO-LCD-16",
+            "prixHT": 115.2
+          },
+          {
+            "nom": "Nappe vidéo eDP HP EliteBook 860 G9",
+            "reference": "HP-ELITEBO-EDP",
+            "prixHT": 25.2
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur HP 65W USB-C d'origine",
+            "reference": "HP-ELITEBO-AC65W",
+            "prixHT": 50.4
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) EliteBook 860 G9",
+            "reference": "HP-ELITEBO-PWR-IO",
+            "prixHT": 40.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-probook-450-g9",
+    "categorie": "PC Portable",
+    "marque": "HP",
+    "modele": "ProBook 450 G9",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+ProBook+450+G9+Maintenance+and+Service+Guide+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Démarrage bloqué sur le logo, lenteurs critiques ou disque non détecté",
+        "causeProbable": "SSD NVMe M.2 saturé en secteurs défectueux ou système de fichiers corrompu",
+        "piecesRecommandees": [
+          {
+            "nom": "SSD NVMe M.2 PCIe Gen4 512 Go Pro",
+            "reference": "SSD-NVME-512G4",
+            "prixHT": 59
+          }
+        ]
+      },
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU ProBook 450 G9",
+            "reference": "HP-PROBOOK-FAN",
+            "prixHT": 31.5
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé HP ProBook 450 G9",
+            "reference": "HP-PROBOOK-KB-FR",
+            "prixHT": 64
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-zbook-firefly-14-g9",
+    "categorie": "PC Portable",
+    "marque": "HP",
+    "modele": "ZBook Firefly 14 G9",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+ZBook+Firefly+14+G9+Maintenance+and+Service+Guide+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur HP 65W USB-C d'origine",
+            "reference": "HP-ZBOOKFI-AC65W",
+            "prixHT": 50.4
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) ZBook Firefly 14 G9",
+            "reference": "HP-ZBOOKFI-PWR-IO",
+            "prixHT": 40.8
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 14\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 14\" Full HD IPS antireflet (ZBook Firefly 14 G9)",
+            "reference": "HP-ZBOOKFI-LCD-14",
+            "prixHT": 115.2
+          },
+          {
+            "nom": "Nappe vidéo eDP HP ZBook Firefly 14 G9",
+            "reference": "HP-ZBOOKFI-EDP",
+            "prixHT": 25.2
+          }
+        ]
+      },
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU ZBook Firefly 14 G9",
+            "reference": "HP-ZBOOKFI-FAN",
+            "prixHT": 37.8
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-pavilion-15-eg2000",
+    "categorie": "PC Portable",
+    "marque": "HP",
+    "modele": "Pavilion 15-eg2000",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+Pavilion+15-eg2000+Maintenance+and+Service+Guide+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé HP Pavilion 15-eg2000",
+            "reference": "HP-PAVILIO-KB-FR",
+            "prixHT": 64
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité Pavilion 15-eg2000",
+            "reference": "HP-PAVILIO-BAT",
+            "prixHT": 76
+          }
+        ]
+      },
+      {
+        "symptome": "Démarrage bloqué sur le logo, lenteurs critiques ou disque non détecté",
+        "causeProbable": "SSD NVMe M.2 saturé en secteurs défectueux ou système de fichiers corrompu",
+        "piecesRecommandees": [
+          {
+            "nom": "SSD NVMe M.2 PCIe Gen4 512 Go Pro",
+            "reference": "SSD-NVME-512G4",
+            "prixHT": 59
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-envy-x360-15-ew0000",
+    "categorie": "PC Portable",
+    "marque": "HP",
+    "modele": "Envy x360 15-ew0000",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+Envy+x360+15-ew0000+Maintenance+and+Service+Guide+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 15.6\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 15.6\" Full HD IPS antireflet (Envy x360 15-ew0000)",
+            "reference": "HP-ENVYX36-LCD-156",
+            "prixHT": 115.2
+          },
+          {
+            "nom": "Nappe vidéo eDP HP Envy x360 15-ew0000",
+            "reference": "HP-ENVYX36-EDP",
+            "prixHT": 25.2
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité Envy x360 15-ew0000",
+            "reference": "HP-ENVYX36-BAT",
+            "prixHT": 91.2
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur HP 65W USB-C d'origine",
+            "reference": "HP-ENVYX36-AC65W",
+            "prixHT": 50.4
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) Envy x360 15-ew0000",
+            "reference": "HP-ENVYX36-PWR-IO",
+            "prixHT": 40.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-elitebook-650-g9",
+    "categorie": "PC Portable",
+    "marque": "HP",
+    "modele": "EliteBook 650 G9",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+EliteBook+650+G9+Maintenance+and+Service+Guide+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU EliteBook 650 G9",
+            "reference": "HP-ELITEBO-FAN",
+            "prixHT": 31.5
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Charnière bloquée, coque plastique fissurée à l'ouverture du capot",
+        "causeProbable": "Insert métallique arraché du capot arrière ou charnières grippées",
+        "piecesRecommandees": [
+          {
+            "nom": "Jeu de charnières gauche/droite EliteBook 650 G9",
+            "reference": "HP-ELITEBO-HINGE",
+            "prixHT": 28
+          },
+          {
+            "nom": "Capot arrière LCD (Back Cover) EliteBook 650 G9",
+            "reference": "HP-ELITEBO-COVER",
+            "prixHT": 48
+          }
+        ]
+      },
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé HP EliteBook 650 G9",
+            "reference": "HP-ELITEBO-KB-FR",
+            "prixHT": 64
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-elitedesk-800-g9-sff",
+    "categorie": "Tour PC",
+    "marque": "HP",
+    "modele": "EliteDesk 800 G9 SFF",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+EliteDesk+800+G9+SFF+Maintenance+and+Service+Guide+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Aucun allumage, voyant d'alimentation éteint ou clignotant ambre/rouge",
+        "causeProbable": "Bloc d'alimentation propriétaire HS suite à surtension secteur ou condensateurs gonflés",
+        "piecesRecommandees": [
+          {
+            "nom": "Bloc d'alimentation HP 260W 80+ Bronze (EliteDesk 800 G9 SFF)",
+            "reference": "HP-ELITEDE-PSU",
+            "prixHT": 74
+          }
+        ]
+      },
+      {
+        "symptome": "Bruit métallique dans le boîtier, température CPU > 90 °C et arrêt sécurité",
+        "causeProbable": "Ventirad processeur encrassé, ventilateur boîtier grippé et pâte thermique sèche",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventirad CPU compatible HP EliteDesk 800 G9 SFF",
+            "reference": "HP-ELITEDE-COOLER",
+            "prixHT": 36
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (seringue atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (HP)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 46
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-z2-g9-tower",
+    "categorie": "Tour PC",
+    "marque": "HP",
+    "modele": "Z2 G9 Tower",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+Z2+G9+Tower+Maintenance+and+Service+Guide+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (HP)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 62.1
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      },
+      {
+        "symptome": "Bruit métallique dans le boîtier, température CPU > 90 °C et arrêt sécurité",
+        "causeProbable": "Ventirad processeur encrassé, ventilateur boîtier grippé et pâte thermique sèche",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventirad CPU compatible HP Z2 G9 Tower",
+            "reference": "HP-Z2G9TOW-COOLER",
+            "prixHT": 48.6
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (seringue atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Perte de connexion réseau Ethernet ou port RJ45 non détecté",
+        "causeProbable": "Contrôleur LAN intégré endommagé par surtension ligne ou faux contact RJ45",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte réseau PCIe Gigabit Ethernet Intel Pro",
+            "reference": "NIC-PCIE-1G-INT",
+            "prixHT": 26
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-asus-expertbook-b1-b1502",
+    "categorie": "PC Portable",
+    "marque": "Asus",
+    "modele": "ExpertBook B1 B1502",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Asus+ExpertBook+B1+B1502+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur Asus 65W USB-C d'origine",
+            "reference": "ASU-EXPERTB-AC65W",
+            "prixHT": 42
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) ExpertBook B1 B1502",
+            "reference": "ASU-EXPERTB-PWR-IO",
+            "prixHT": 34
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 15.6\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 15.6\" Full HD IPS antireflet (ExpertBook B1 B1502)",
+            "reference": "ASU-EXPERTB-LCD-156",
+            "prixHT": 96
+          },
+          {
+            "nom": "Nappe vidéo eDP Asus ExpertBook B1 B1502",
+            "reference": "ASU-EXPERTB-EDP",
+            "prixHT": 21
+          }
+        ]
+      },
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU ExpertBook B1 B1502",
+            "reference": "ASU-EXPERTB-FAN",
+            "prixHT": 31.5
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-asus-zenbook-14-oled-ux3402",
+    "categorie": "PC Portable",
+    "marque": "Asus",
+    "modele": "ZenBook 14 OLED UX3402",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Asus+ZenBook+14+OLED+UX3402+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé Asus ZenBook 14 OLED UX3402",
+            "reference": "ASU-ZENBOOK-KB-FR",
+            "prixHT": 76.8
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité ZenBook 14 OLED UX3402",
+            "reference": "ASU-ZENBOOK-BAT",
+            "prixHT": 91.2
+          }
+        ]
+      },
+      {
+        "symptome": "Démarrage bloqué sur le logo, lenteurs critiques ou disque non détecté",
+        "causeProbable": "SSD NVMe M.2 saturé en secteurs défectueux ou système de fichiers corrompu",
+        "piecesRecommandees": [
+          {
+            "nom": "SSD NVMe M.2 PCIe Gen4 512 Go Pro",
+            "reference": "SSD-NVME-512G4",
+            "prixHT": 59
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-asus-vivobook-15-x1502",
+    "categorie": "PC Portable",
+    "marque": "Asus",
+    "modele": "VivoBook 15 X1502",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Asus+VivoBook+15+X1502+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 15.6\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 15.6\" Full HD IPS antireflet (VivoBook 15 X1502)",
+            "reference": "ASU-VIVOBOO-LCD-156",
+            "prixHT": 96
+          },
+          {
+            "nom": "Nappe vidéo eDP Asus VivoBook 15 X1502",
+            "reference": "ASU-VIVOBOO-EDP",
+            "prixHT": 21
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité VivoBook 15 X1502",
+            "reference": "ASU-VIVOBOO-BAT",
+            "prixHT": 76
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur Asus 65W USB-C d'origine",
+            "reference": "ASU-VIVOBOO-AC65W",
+            "prixHT": 42
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) VivoBook 15 X1502",
+            "reference": "ASU-VIVOBOO-PWR-IO",
+            "prixHT": 34
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-asus-rog-strix-g15-g513",
+    "categorie": "PC Portable",
+    "marque": "Asus",
+    "modele": "ROG Strix G15 G513",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Asus+ROG+Strix+G15+G513+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU ROG Strix G15 G513",
+            "reference": "ASU-ROGSTRI-FAN",
+            "prixHT": 40.95
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Charnière bloquée, coque plastique fissurée à l'ouverture du capot",
+        "causeProbable": "Insert métallique arraché du capot arrière ou charnières grippées",
+        "piecesRecommandees": [
+          {
+            "nom": "Jeu de charnières gauche/droite ROG Strix G15 G513",
+            "reference": "ASU-ROGSTRI-HINGE",
+            "prixHT": 36.4
+          },
+          {
+            "nom": "Capot arrière LCD (Back Cover) ROG Strix G15 G513",
+            "reference": "ASU-ROGSTRI-COVER",
+            "prixHT": 62.4
+          }
+        ]
+      },
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé Asus ROG Strix G15 G513",
+            "reference": "ASU-ROGSTRI-KB-FR",
+            "prixHT": 83.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-asus-tuf-gaming-a15-fa507",
+    "categorie": "PC Portable",
+    "marque": "Asus",
+    "modele": "TUF Gaming A15 FA507",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Asus+TUF+Gaming+A15+FA507+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité TUF Gaming A15 FA507",
+            "reference": "ASU-TUFGAMI-BAT",
+            "prixHT": 98.8
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 15.6\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 15.6\" Full HD IPS antireflet (TUF Gaming A15 FA507)",
+            "reference": "ASU-TUFGAMI-LCD-156",
+            "prixHT": 124.8
+          },
+          {
+            "nom": "Nappe vidéo eDP Asus TUF Gaming A15 FA507",
+            "reference": "ASU-TUFGAMI-EDP",
+            "prixHT": 27.3
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur Asus 200W USB-C d'origine",
+            "reference": "ASU-TUFGAMI-AC200W",
+            "prixHT": 54.6
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) TUF Gaming A15 FA507",
+            "reference": "ASU-TUFGAMI-PWR-IO",
+            "prixHT": 44.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-asus-expertcenter-d5-tower-d500td",
+    "categorie": "Tour PC",
+    "marque": "Asus",
+    "modele": "ExpertCenter D5 Tower D500TD",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=Asus+ExpertCenter+D5+Tower+D500TD+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (Asus)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 46
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      },
+      {
+        "symptome": "Bruit métallique dans le boîtier, température CPU > 90 °C et arrêt sécurité",
+        "causeProbable": "Ventirad processeur encrassé, ventilateur boîtier grippé et pâte thermique sèche",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventirad CPU compatible Asus ExpertCenter D5 Tower D500TD",
+            "reference": "ASU-EXPERTC-COOLER",
+            "prixHT": 36
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (seringue atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Perte de connexion réseau Ethernet ou port RJ45 non détecté",
+        "causeProbable": "Contrôleur LAN intégré endommagé par surtension ligne ou faux contact RJ45",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte réseau PCIe Gigabit Ethernet Intel Pro",
+            "reference": "NIC-PCIE-1G-INT",
+            "prixHT": 26
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-asus-proart-station-pd5",
+    "categorie": "Tour PC",
+    "marque": "Asus",
+    "modele": "ProArt Station PD5",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=Asus+ProArt+Station+PD5+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Aucun allumage, voyant d'alimentation éteint ou clignotant ambre/rouge",
+        "causeProbable": "Bloc d'alimentation propriétaire HS suite à surtension secteur ou condensateurs gonflés",
+        "piecesRecommandees": [
+          {
+            "nom": "Bloc d'alimentation Asus 550W 80+ Bronze (ProArt Station PD5)",
+            "reference": "ASU-PROARTS-PSU",
+            "prixHT": 99.9
+          }
+        ]
+      },
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (Asus)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 62.1
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      },
+      {
+        "symptome": "Perte de connexion réseau Ethernet ou port RJ45 non détecté",
+        "causeProbable": "Contrôleur LAN intégré endommagé par surtension ligne ou faux contact RJ45",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte réseau PCIe Gigabit Ethernet Intel Pro",
+            "reference": "NIC-PCIE-1G-INT",
+            "prixHT": 26
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-acer-travelmate-p2-tmp215-54",
+    "categorie": "PC Portable",
+    "marque": "Acer",
+    "modele": "TravelMate P2 TMP215-54",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Acer+TravelMate+P2+TMP215-54+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé Acer TravelMate P2 TMP215-54",
+            "reference": "ACE-TRAVELM-KB-FR",
+            "prixHT": 64
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité TravelMate P2 TMP215-54",
+            "reference": "ACE-TRAVELM-BAT",
+            "prixHT": 76
+          }
+        ]
+      },
+      {
+        "symptome": "Démarrage bloqué sur le logo, lenteurs critiques ou disque non détecté",
+        "causeProbable": "SSD NVMe M.2 saturé en secteurs défectueux ou système de fichiers corrompu",
+        "piecesRecommandees": [
+          {
+            "nom": "SSD NVMe M.2 PCIe Gen4 512 Go Pro",
+            "reference": "SSD-NVME-512G4",
+            "prixHT": 59
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-acer-swift-3-sf314-512",
+    "categorie": "PC Portable",
+    "marque": "Acer",
+    "modele": "Swift 3 SF314-512",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Acer+Swift+3+SF314-512+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 14\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 14\" Full HD IPS antireflet (Swift 3 SF314-512)",
+            "reference": "ACE-SWIFT3S-LCD-14",
+            "prixHT": 115.2
+          },
+          {
+            "nom": "Nappe vidéo eDP Acer Swift 3 SF314-512",
+            "reference": "ACE-SWIFT3S-EDP",
+            "prixHT": 25.2
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité Swift 3 SF314-512",
+            "reference": "ACE-SWIFT3S-BAT",
+            "prixHT": 91.2
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur Acer 65W USB-C d'origine",
+            "reference": "ACE-SWIFT3S-AC65W",
+            "prixHT": 50.4
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) Swift 3 SF314-512",
+            "reference": "ACE-SWIFT3S-PWR-IO",
+            "prixHT": 40.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-acer-aspire-5-a515-57",
+    "categorie": "PC Portable",
+    "marque": "Acer",
+    "modele": "Aspire 5 A515-57",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Acer+Aspire+5+A515-57+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Ventilateur très bruyant, surchauffe clavier et extinction brutale en charge",
+        "causeProbable": "Pâte thermique desséchée, radiateur obstrué par la poussière ou roulement de ventilateur grippé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur de refroidissement CPU Aspire 5 A515-57",
+            "reference": "ACE-ASPIRE5-FAN",
+            "prixHT": 31.5
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (forfait consommable atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Charnière bloquée, coque plastique fissurée à l'ouverture du capot",
+        "causeProbable": "Insert métallique arraché du capot arrière ou charnières grippées",
+        "piecesRecommandees": [
+          {
+            "nom": "Jeu de charnières gauche/droite Aspire 5 A515-57",
+            "reference": "ACE-ASPIRE5-HINGE",
+            "prixHT": 28
+          },
+          {
+            "nom": "Capot arrière LCD (Back Cover) Aspire 5 A515-57",
+            "reference": "ACE-ASPIRE5-COVER",
+            "prixHT": 48
+          }
+        ]
+      },
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Oxydation de la membrane clavier ou nappe clavier endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Clavier AZERTY FR rétroéclairé Acer Aspire 5 A515-57",
+            "reference": "ACE-ASPIRE5-KB-FR",
+            "prixHT": 64
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-acer-nitro-5-an515-58",
+    "categorie": "PC Portable",
+    "marque": "Acer",
+    "modele": "Nitro 5 AN515-58",
+    "imageUrl": "assets/img/laptop-business.svg",
+    "lienNotice": "https://www.google.com/search?q=Acer+Nitro+5+AN515-58+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité Nitro 5 AN515-58",
+            "reference": "ACE-NITRO5A-BAT",
+            "prixHT": 98.8
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Dalle LCD 15.6\" FHD/IPS endommagée ou nappe vidéo eDP coupée dans la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Dalle écran 15.6\" Full HD IPS antireflet (Nitro 5 AN515-58)",
+            "reference": "ACE-NITRO5A-LCD-156",
+            "prixHT": 124.8
+          },
+          {
+            "nom": "Nappe vidéo eDP Acer Nitro 5 AN515-58",
+            "reference": "ACE-NITRO5A-EDP",
+            "prixHT": 27.3
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus ou port de charge USB-C / DC-In instable",
+        "causeProbable": "Connecteur d'alimentation dessoudé, bloc secteur défectueux ou batterie en fin de vie",
+        "piecesRecommandees": [
+          {
+            "nom": "Adaptateur secteur Acer 180W USB-C d'origine",
+            "reference": "ACE-NITRO5A-AC180W",
+            "prixHT": 54.6
+          },
+          {
+            "nom": "Connecteur de charge interne (DC-In / USB-C) Nitro 5 AN515-58",
+            "reference": "ACE-NITRO5A-PWR-IO",
+            "prixHT": 44.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-acer-veriton-m4690g",
+    "categorie": "Tour PC",
+    "marque": "Acer",
+    "modele": "Veriton M4690G",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=Acer+Veriton+M4690G+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (Acer)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 46
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      },
+      {
+        "symptome": "Bruit métallique dans le boîtier, température CPU > 90 °C et arrêt sécurité",
+        "causeProbable": "Ventirad processeur encrassé, ventilateur boîtier grippé et pâte thermique sèche",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventirad CPU compatible Acer Veriton M4690G",
+            "reference": "ACE-VERITON-COOLER",
+            "prixHT": 36
+          },
+          {
+            "nom": "Pâte thermique haute conductivité (seringue atelier)",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Perte de connexion réseau Ethernet ou port RJ45 non détecté",
+        "causeProbable": "Contrôleur LAN intégré endommagé par surtension ligne ou faux contact RJ45",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte réseau PCIe Gigabit Ethernet Intel Pro",
+            "reference": "NIC-PCIE-1G-INT",
+            "prixHT": 26
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-acer-veriton-x2690g",
+    "categorie": "Tour PC",
+    "marque": "Acer",
+    "modele": "Veriton X2690G",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=Acer+Veriton+X2690G+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Aucun allumage, voyant d'alimentation éteint ou clignotant ambre/rouge",
+        "causeProbable": "Bloc d'alimentation propriétaire HS suite à surtension secteur ou condensateurs gonflés",
+        "piecesRecommandees": [
+          {
+            "nom": "Bloc d'alimentation Acer 260W 80+ Bronze (Veriton X2690G)",
+            "reference": "ACE-VERITON-PSU",
+            "prixHT": 74
+          }
+        ]
+      },
+      {
+        "symptome": "Écrans bleus (BSOD) à répétition, bips au démarrage ou figeages Windows",
+        "causeProbable": "Barrette mémoire DDR4/DDR5 défectueuse ou SSD système en erreur SMART",
+        "piecesRecommandees": [
+          {
+            "nom": "Barrette mémoire 16 Go DDR4/DDR5 UDIMM (Acer)",
+            "reference": "RAM-UDIMM-16G",
+            "prixHT": 46
+          },
+          {
+            "nom": "SSD NVMe M.2 1 To PCIe 4.0 Entreprise",
+            "reference": "SSD-NVME-1TB-G4",
+            "prixHT": 89
+          }
+        ]
+      },
+      {
+        "symptome": "Perte de connexion réseau Ethernet ou port RJ45 non détecté",
+        "causeProbable": "Contrôleur LAN intégré endommagé par surtension ligne ou faux contact RJ45",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte réseau PCIe Gigabit Ethernet Intel Pro",
+            "reference": "NIC-PCIE-1G-INT",
+            "prixHT": 26
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-apple-macbook-air-13-m2-a2681",
+    "categorie": "PC Portable",
+    "marque": "Apple",
+    "modele": "MacBook Air 13\" M2 (A2681)",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Apple+MacBook+Air+13%22+M2+(A2681)+Repair+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 2,
+    "pannesFrequentes": [
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Mécanisme ciseaux encrassé ou oxydation du topcase suite à projection de liquide",
+        "piecesRecommandees": [
+          {
+            "nom": "Topcase + clavier AZERTY FR rétroéclairé MacBook Air 13\" M2 (A2681)",
+            "reference": "APP-MACBOOK-KB-FR",
+            "prixHT": 155
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité MacBook Air 13\" M2 (A2681)",
+            "reference": "APP-MACBOOK-BAT",
+            "prixHT": 117.8
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Ensemble écran Retina fissuré ou nappe rétroéclairage sectionnée au niveau de la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Bloc écran complet Retina 13.6\" MacBook Air 13\" M2 (A2681)",
+            "reference": "APP-MACBOOK-LCD-136",
+            "prixHT": 245
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-apple-macbook-air-13-m1-a2337",
+    "categorie": "PC Portable",
+    "marque": "Apple",
+    "modele": "MacBook Air 13\" M1 (A2337)",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Apple+MacBook+Air+13%22+M1+(A2337)+Repair+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Ensemble écran Retina fissuré ou nappe rétroéclairage sectionnée au niveau de la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Bloc écran complet Retina 13.3\" MacBook Air 13\" M1 (A2337)",
+            "reference": "APP-MACBOOK-LCD-133",
+            "prixHT": 245
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité MacBook Air 13\" M1 (A2337)",
+            "reference": "APP-MACBOOK-BAT",
+            "prixHT": 117.8
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus sur les ports Thunderbolt / USB-C ou batterie non reconnue",
+        "causeProbable": "Contrôleur USB-C / carte I/O MagSafe endommagé ou bloc secteur USB-C HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Chargeur USB-C 30W + câble USB-C / MagSafe",
+            "reference": "APP-MACBOOK-AC30W",
+            "prixHT": 65.1
+          },
+          {
+            "nom": "Carte fille USB-C / MagSafe MacBook Air 13\" M1 (A2337)",
+            "reference": "APP-MACBOOK-PWR-IO",
+            "prixHT": 52.7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-apple-macbook-pro-14-m1-pro-a2442",
+    "categorie": "PC Portable",
+    "marque": "Apple",
+    "modele": "MacBook Pro 14\" M1 Pro (A2442)",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Apple+MacBook+Pro+14%22+M1+Pro+(A2442)+Repair+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 2,
+    "pannesFrequentes": [
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Mécanisme ciseaux encrassé ou oxydation du topcase suite à projection de liquide",
+        "piecesRecommandees": [
+          {
+            "nom": "Topcase + clavier AZERTY FR rétroéclairé MacBook Pro 14\" M1 Pro (A2442)",
+            "reference": "APP-MACBOOK-KB-FR",
+            "prixHT": 155
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité MacBook Pro 14\" M1 Pro (A2442)",
+            "reference": "APP-MACBOOK-BAT",
+            "prixHT": 117.8
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Ensemble écran Retina fissuré ou nappe rétroéclairage sectionnée au niveau de la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Bloc écran complet Retina 14.2\" MacBook Pro 14\" M1 Pro (A2442)",
+            "reference": "APP-MACBOOK-LCD-142",
+            "prixHT": 245
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-apple-macbook-pro-16-m2-pro-a2780",
+    "categorie": "PC Portable",
+    "marque": "Apple",
+    "modele": "MacBook Pro 16\" M2 Pro (A2780)",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Apple+MacBook+Pro+16%22+M2+Pro+(A2780)+Repair+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 2.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Ensemble écran Retina fissuré ou nappe rétroéclairage sectionnée au niveau de la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Bloc écran complet Retina 16.2\" MacBook Pro 16\" M2 Pro (A2780)",
+            "reference": "APP-MACBOOK-LCD-162",
+            "prixHT": 245
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité MacBook Pro 16\" M2 Pro (A2780)",
+            "reference": "APP-MACBOOK-BAT",
+            "prixHT": 117.8
+          }
+        ]
+      },
+      {
+        "symptome": "Ne charge plus sur les ports Thunderbolt / USB-C ou batterie non reconnue",
+        "causeProbable": "Contrôleur USB-C / carte I/O MagSafe endommagé ou bloc secteur USB-C HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Chargeur USB-C 140W + câble USB-C / MagSafe",
+            "reference": "APP-MACBOOK-AC140W",
+            "prixHT": 65.1
+          },
+          {
+            "nom": "Carte fille USB-C / MagSafe MacBook Pro 16\" M2 Pro (A2780)",
+            "reference": "APP-MACBOOK-PWR-IO",
+            "prixHT": 52.7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-apple-macbook-pro-13-m2-a2338",
+    "categorie": "PC Portable",
+    "marque": "Apple",
+    "modele": "MacBook Pro 13\" M2 (A2338)",
+    "imageUrl": "assets/img/laptop-ultra.svg",
+    "lienNotice": "https://www.google.com/search?q=Apple+MacBook+Pro+13%22+M2+(A2338)+Repair+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 2,
+    "pannesFrequentes": [
+      {
+        "symptome": "Touches du clavier inopérantes, saisie doublée ou rétroéclairage HS",
+        "causeProbable": "Mécanisme ciseaux encrassé ou oxydation du topcase suite à projection de liquide",
+        "piecesRecommandees": [
+          {
+            "nom": "Topcase + clavier AZERTY FR rétroéclairé MacBook Pro 13\" M2 (A2338)",
+            "reference": "APP-MACBOOK-KB-FR",
+            "prixHT": 155
+          }
+        ]
+      },
+      {
+        "symptome": "Autonomie inférieure à 45 minutes, extinction à 30% ou batterie gonflée",
+        "causeProbable": "Cellules Lithium-Polymère dégradées après cycles de charge intensifs",
+        "piecesRecommandees": [
+          {
+            "nom": "Batterie interne Li-Ion haute capacité MacBook Pro 13\" M2 (A2338)",
+            "reference": "APP-MACBOOK-BAT",
+            "prixHT": 117.8
+          }
+        ]
+      },
+      {
+        "symptome": "Écran noir, lignes verticales, taches de pression ou dalle fissurée",
+        "causeProbable": "Ensemble écran Retina fissuré ou nappe rétroéclairage sectionnée au niveau de la charnière",
+        "piecesRecommandees": [
+          {
+            "nom": "Bloc écran complet Retina 13.3\" MacBook Pro 13\" M2 (A2338)",
+            "reference": "APP-MACBOOK-LCD-133",
+            "prixHT": 245
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-apple-mac-mini-m2-a2686",
+    "categorie": "Tour PC",
+    "marque": "Apple",
+    "modele": "Mac mini M2 (A2686)",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=Apple+Mac+mini+M2+(A2686)+Repair+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Aucun allumage, absence de voyant d'alimentation ou coupure aléatoire",
+        "causeProbable": "Bloc d'alimentation interne ou adaptateur secteur externe Apple HS suite à surtension",
+        "piecesRecommandees": [
+          {
+            "nom": "Alimentation officielle Mac mini M2 (A2686)",
+            "reference": "APP-MACMINI-PSU",
+            "prixHT": 166.75
+          }
+        ]
+      },
+      {
+        "symptome": "Ventilation à plein régime et ralentissements prolongés sous charge",
+        "causeProbable": "Encrassement complet du conduit thermique interne et sonde température perturbée",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur interne d'origine Mac mini M2 (A2686)",
+            "reference": "APP-MACMINI-FAN",
+            "prixHT": 78.3
+          },
+          {
+            "nom": "Kit nettoyage interne + pâte thermique atelier",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Ports Thunderbolt / Ethernet inactifs ou perte de signal HDMI",
+        "causeProbable": "Décharge électrostatique sur les ports arrière ou carte d'E/S endommagée",
+        "piecesRecommandees": [
+          {
+            "nom": "Module ports arrière / Ethernet Mac mini M2 (A2686)",
+            "reference": "APP-MACMINI-IO-MOD",
+            "prixHT": 92
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-apple-imac-24-m1-a2438",
+    "categorie": "Tour PC",
+    "marque": "Apple",
+    "modele": "iMac 24\" M1 (A2438)",
+    "imageUrl": "assets/img/desktop-tower.svg",
+    "lienNotice": "https://www.google.com/search?q=Apple+iMac+24%22+M1+(A2438)+Repair+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 2.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Aucun allumage, absence de voyant d'alimentation ou coupure aléatoire",
+        "causeProbable": "Bloc d'alimentation interne ou adaptateur secteur externe Apple HS suite à surtension",
+        "piecesRecommandees": [
+          {
+            "nom": "Alimentation officielle iMac 24\" M1 (A2438)",
+            "reference": "APP-IMAC24M-PSU",
+            "prixHT": 166.75
+          }
+        ]
+      },
+      {
+        "symptome": "Ventilation à plein régime et ralentissements prolongés sous charge",
+        "causeProbable": "Encrassement complet du conduit thermique interne et sonde température perturbée",
+        "piecesRecommandees": [
+          {
+            "nom": "Ventilateur interne d'origine iMac 24\" M1 (A2438)",
+            "reference": "APP-IMAC24M-FAN",
+            "prixHT": 78.3
+          },
+          {
+            "nom": "Kit nettoyage interne + pâte thermique atelier",
+            "reference": "CONS-PATE-TH",
+            "prixHT": 9
+          }
+        ]
+      },
+      {
+        "symptome": "Dalle 4.5K fissurée, scintillement ou zone sombre sur l'écran",
+        "causeProbable": "Ensemble vitre + dalle Retina endommagé ou câble LVDS/eDP défectueux",
+        "piecesRecommandees": [
+          {
+            "nom": "Ensemble écran Retina 24\" 4.5K complet + adhésifs",
+            "reference": "APP-IMAC24M-LCD24",
+            "prixHT": 345
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-m404dn",
+    "categorie": "Imprimante Laser",
+    "marque": "HP",
+    "modele": "LaserJet Pro M404dn",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+LaserJet+Pro+M404dn+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie et traces noires / toner non fixé",
+        "causeProbable": "Film chauffant (fuser) déchiré ou rouleau presseur de l'unité de fusion usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V (RM2-2555)",
+            "reference": "HP-RM2-2555",
+            "prixHT": 139
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac 2 ou prise de plusieurs feuilles",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation Bac 2",
+            "reference": "HP-KIT-ROLL-M404",
+            "prixHT": 24.5
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur 49.XXXX ou blocage à l'initialisation / perte réseau",
+        "causeProbable": "Carte formatrice (Formatter Board) défectueuse ou firmware corrompu",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte formatrice HP LaserJet Pro M404dn",
+            "reference": "HP-FMT-M404DN",
+            "prixHT": 118
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-laserjet-pro-4002dn",
+    "categorie": "Imprimante Laser",
+    "marque": "HP",
+    "modele": "LaserJet Pro 4002dn",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+LaserJet+Pro+4002dn+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V HP LaserJet Pro 4002dn",
+            "reference": "HP-LASERJE-FUSER-220V",
+            "prixHT": 132
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation LaserJet Pro 4002dn",
+            "reference": "HP-LASERJE-ROLL-KIT",
+            "prixHT": 24.5
+          }
+        ]
+      },
+      {
+        "symptome": "Pages pâles, fond grisé ou points répétés à intervalle régulier sur toute la page",
+        "causeProbable": "Unité tambour photosensible (Drum) en fin de cycle ou rouleau de charge encrassé",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité tambour (Drum Unit) haute capacité LaserJet Pro 4002dn",
+            "reference": "HP-LASERJE-DRUM",
+            "prixHT": 68
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-laserjet-pro-mfp-m428fdw",
+    "categorie": "Imprimante Laser",
+    "marque": "HP",
+    "modele": "LaserJet Pro MFP M428fdw",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+LaserJet+Pro+MFP+M428fdw+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V HP LaserJet Pro MFP M428fdw",
+            "reference": "HP-LASERJE-FUSER-220V",
+            "prixHT": 132
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation LaserJet Pro MFP M428fdw",
+            "reference": "HP-LASERJE-ROLL-KIT",
+            "prixHT": 24.5
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF LaserJet Pro MFP M428fdw",
+            "reference": "HP-LASERJE-ADF-KIT",
+            "prixHT": 34
+          },
+          {
+            "nom": "Nappe plate scanner CIS LaserJet Pro MFP M428fdw",
+            "reference": "HP-LASERJE-SCAN-FFC",
+            "prixHT": 19
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-color-laserjet-pro-m454dw",
+    "categorie": "Imprimante Laser",
+    "marque": "HP",
+    "modele": "Color LaserJet Pro M454dw",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+Color+LaserJet+Pro+M454dw+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Décalage des couleurs, traînées verticales cyan/magenta ou défaut de transfert",
+        "causeProbable": "Courroie de transfert intermédiaire (ITB) rayée ou racleur de nettoyage saturé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ensemble courroie de transfert (ITB) HP Color LaserJet Pro M454dw",
+            "reference": "HP-COLORLA-ITB",
+            "prixHT": 158
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation Color LaserJet Pro M454dw",
+            "reference": "HP-COLORLA-ROLL-KIT",
+            "prixHT": 29.4
+          }
+        ]
+      },
+      {
+        "symptome": "Blocage à l'initialisation, code erreur système ou perte complète réseau/USB",
+        "causeProbable": "Carte formatrice (Formatter Board) défectueuse ou mémoire flash corrompue",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte formatrice principale HP Color LaserJet Pro M454dw",
+            "reference": "HP-COLORLA-FMT",
+            "prixHT": 136.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-color-laserjet-pro-mfp-m479fdw",
+    "categorie": "Imprimante Laser",
+    "marque": "HP",
+    "modele": "Color LaserJet Pro MFP M479fdw",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+Color+LaserJet+Pro+MFP+M479fdw+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 2,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V HP Color LaserJet Pro MFP M479fdw",
+            "reference": "HP-COLORLA-FUSER-220V",
+            "prixHT": 158.4
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation Color LaserJet Pro MFP M479fdw",
+            "reference": "HP-COLORLA-ROLL-KIT",
+            "prixHT": 29.4
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF Color LaserJet Pro MFP M479fdw",
+            "reference": "HP-COLORLA-ADF-KIT",
+            "prixHT": 40.8
+          },
+          {
+            "nom": "Nappe plate scanner CIS Color LaserJet Pro MFP M479fdw",
+            "reference": "HP-COLORLA-SCAN-FFC",
+            "prixHT": 22.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-laserjet-enterprise-m608dn",
+    "categorie": "Imprimante Laser",
+    "marque": "HP",
+    "modele": "LaserJet Enterprise M608dn",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+LaserJet+Enterprise+M608dn+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 2,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V HP LaserJet Enterprise M608dn",
+            "reference": "HP-LASERJE-FUSER-220V",
+            "prixHT": 191.4
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation LaserJet Enterprise M608dn",
+            "reference": "HP-LASERJE-ROLL-KIT",
+            "prixHT": 35.53
+          }
+        ]
+      },
+      {
+        "symptome": "Pages pâles, fond grisé ou points répétés à intervalle régulier sur toute la page",
+        "causeProbable": "Unité tambour photosensible (Drum) en fin de cycle ou rouleau de charge encrassé",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité tambour (Drum Unit) haute capacité LaserJet Enterprise M608dn",
+            "reference": "HP-LASERJE-DRUM",
+            "prixHT": 98.6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-laserjet-pro-m15w",
+    "categorie": "Imprimante Laser",
+    "marque": "HP",
+    "modele": "LaserJet Pro M15w",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+LaserJet+Pro+M15w+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V HP LaserJet Pro M15w",
+            "reference": "HP-LASERJE-FUSER-220V",
+            "prixHT": 132
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation LaserJet Pro M15w",
+            "reference": "HP-LASERJE-ROLL-KIT",
+            "prixHT": 24.5
+          }
+        ]
+      },
+      {
+        "symptome": "Blocage à l'initialisation, code erreur système ou perte complète réseau/USB",
+        "causeProbable": "Carte formatrice (Formatter Board) défectueuse ou mémoire flash corrompue",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte formatrice principale HP LaserJet Pro M15w",
+            "reference": "HP-LASERJE-FMT",
+            "prixHT": 114
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-laserjet-enterprise-mfp-m528dn",
+    "categorie": "Imprimante Laser",
+    "marque": "HP",
+    "modele": "LaserJet Enterprise MFP M528dn",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+LaserJet+Enterprise+MFP+M528dn+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 2.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V HP LaserJet Enterprise MFP M528dn",
+            "reference": "HP-LASERJE-FUSER-220V",
+            "prixHT": 191.4
+          }
+        ]
+      },
+      {
+        "symptome": "Pages pâles, fond grisé ou points répétés à intervalle régulier sur toute la page",
+        "causeProbable": "Unité tambour photosensible (Drum) en fin de cycle ou rouleau de charge encrassé",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité tambour (Drum Unit) haute capacité LaserJet Enterprise MFP M528dn",
+            "reference": "HP-LASERJE-DRUM",
+            "prixHT": 98.6
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF LaserJet Enterprise MFP M528dn",
+            "reference": "HP-LASERJE-ADF-KIT",
+            "prixHT": 49.3
+          },
+          {
+            "nom": "Nappe plate scanner CIS LaserJet Enterprise MFP M528dn",
+            "reference": "HP-LASERJE-SCAN-FFC",
+            "prixHT": 27.55
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-officejet-pro-9010e",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "HP",
+    "modele": "OfficeJet Pro 9010e",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+OfficeJet+Pro+9010e+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète HP OfficeJet Pro 9010e",
+            "reference": "HP-OFFICEJ-HEAD",
+            "prixHT": 116.1
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier HP OfficeJet Pro 9010e",
+            "reference": "HP-OFFICEJ-FEED-ROLL",
+            "prixHT": 29.7
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) OfficeJet Pro 9010e",
+            "reference": "HP-OFFICEJ-ENC-STRIP",
+            "prixHT": 20.93
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot OfficeJet Pro 9010e",
+            "reference": "HP-OFFICEJ-CR-BELT",
+            "prixHT": 24.3
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge OfficeJet Pro 9010e",
+            "reference": "HP-OFFICEJ-PUMP-CAP",
+            "prixHT": 56.7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-officejet-pro-8022e",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "HP",
+    "modele": "OfficeJet Pro 8022e",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+OfficeJet+Pro+8022e+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée HP (OfficeJet Pro 8022e)",
+            "reference": "HP-OFFICEJ-MAINTBOX",
+            "prixHT": 29.03
+          }
+        ]
+      },
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète HP OfficeJet Pro 8022e",
+            "reference": "HP-OFFICEJ-HEAD",
+            "prixHT": 116.1
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot OfficeJet Pro 8022e",
+            "reference": "HP-OFFICEJ-CR-BELT",
+            "prixHT": 24.3
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge OfficeJet Pro 8022e",
+            "reference": "HP-OFFICEJ-PUMP-CAP",
+            "prixHT": 56.7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-smart-tank-7305",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "HP",
+    "modele": "Smart Tank 7305",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+Smart+Tank+7305+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète HP Smart Tank 7305",
+            "reference": "HP-SMARTTA-HEAD",
+            "prixHT": 98.9
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée HP (Smart Tank 7305)",
+            "reference": "HP-SMARTTA-MAINTBOX",
+            "prixHT": 24.73
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier HP Smart Tank 7305",
+            "reference": "HP-SMARTTA-FEED-ROLL",
+            "prixHT": 25.3
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) Smart Tank 7305",
+            "reference": "HP-SMARTTA-ENC-STRIP",
+            "prixHT": 17.83
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-hp-envy-inspire-7220e",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "HP",
+    "modele": "Envy Inspire 7220e",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=HP+Envy+Inspire+7220e+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète HP Envy Inspire 7220e",
+            "reference": "HP-ENVYINS-HEAD",
+            "prixHT": 86
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier HP Envy Inspire 7220e",
+            "reference": "HP-ENVYINS-FEED-ROLL",
+            "prixHT": 22
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) Envy Inspire 7220e",
+            "reference": "HP-ENVYINS-ENC-STRIP",
+            "prixHT": 15.5
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot Envy Inspire 7220e",
+            "reference": "HP-ENVYINS-CR-BELT",
+            "prixHT": 18
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge Envy Inspire 7220e",
+            "reference": "HP-ENVYINS-PUMP-CAP",
+            "prixHT": 42
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-brother-hl-l2350dw",
+    "categorie": "Imprimante Laser",
+    "marque": "Brother",
+    "modele": "HL-L2350DW",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Brother+HL-L2350DW+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Brother HL-L2350DW",
+            "reference": "BRO-HLL2350-FUSER-220V",
+            "prixHT": 132
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation HL-L2350DW",
+            "reference": "BRO-HLL2350-ROLL-KIT",
+            "prixHT": 24.5
+          }
+        ]
+      },
+      {
+        "symptome": "Blocage à l'initialisation, code erreur système ou perte complète réseau/USB",
+        "causeProbable": "Carte formatrice (Formatter Board) défectueuse ou mémoire flash corrompue",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte formatrice principale Brother HL-L2350DW",
+            "reference": "BRO-HLL2350-FMT",
+            "prixHT": 114
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-brother-hl-l2375dw",
+    "categorie": "Imprimante Laser",
+    "marque": "Brother",
+    "modele": "HL-L2375DW",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Brother+HL-L2375DW+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Brother HL-L2375DW",
+            "reference": "BRO-HLL2375-FUSER-220V",
+            "prixHT": 132
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation HL-L2375DW",
+            "reference": "BRO-HLL2375-ROLL-KIT",
+            "prixHT": 24.5
+          }
+        ]
+      },
+      {
+        "symptome": "Pages pâles, fond grisé ou points répétés à intervalle régulier sur toute la page",
+        "causeProbable": "Unité tambour photosensible (Drum) en fin de cycle ou rouleau de charge encrassé",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité tambour (Drum Unit) haute capacité HL-L2375DW",
+            "reference": "BRO-HLL2375-DRUM",
+            "prixHT": 68
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-brother-mfc-l2710dw",
+    "categorie": "Imprimante Laser",
+    "marque": "Brother",
+    "modele": "MFC-L2710DW",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Brother+MFC-L2710DW+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Brother MFC-L2710DW",
+            "reference": "BRO-MFCL271-FUSER-220V",
+            "prixHT": 132
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation MFC-L2710DW",
+            "reference": "BRO-MFCL271-ROLL-KIT",
+            "prixHT": 24.5
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF MFC-L2710DW",
+            "reference": "BRO-MFCL271-ADF-KIT",
+            "prixHT": 34
+          },
+          {
+            "nom": "Nappe plate scanner CIS MFC-L2710DW",
+            "reference": "BRO-MFCL271-SCAN-FFC",
+            "prixHT": 19
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-brother-mfc-l2750dw",
+    "categorie": "Imprimante Laser",
+    "marque": "Brother",
+    "modele": "MFC-L2750DW",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Brother+MFC-L2750DW+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Brother MFC-L2750DW",
+            "reference": "BRO-MFCL275-FUSER-220V",
+            "prixHT": 132
+          }
+        ]
+      },
+      {
+        "symptome": "Pages pâles, fond grisé ou points répétés à intervalle régulier sur toute la page",
+        "causeProbable": "Unité tambour photosensible (Drum) en fin de cycle ou rouleau de charge encrassé",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité tambour (Drum Unit) haute capacité MFC-L2750DW",
+            "reference": "BRO-MFCL275-DRUM",
+            "prixHT": 68
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF MFC-L2750DW",
+            "reference": "BRO-MFCL275-ADF-KIT",
+            "prixHT": 34
+          },
+          {
+            "nom": "Nappe plate scanner CIS MFC-L2750DW",
+            "reference": "BRO-MFCL275-SCAN-FFC",
+            "prixHT": 19
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-brother-hl-l5100dn",
+    "categorie": "Imprimante Laser",
+    "marque": "Brother",
+    "modele": "HL-L5100DN",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Brother+HL-L5100DN+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Brother HL-L5100DN",
+            "reference": "BRO-HLL5100-FUSER-220V",
+            "prixHT": 191.4
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation HL-L5100DN",
+            "reference": "BRO-HLL5100-ROLL-KIT",
+            "prixHT": 35.53
+          }
+        ]
+      },
+      {
+        "symptome": "Blocage à l'initialisation, code erreur système ou perte complète réseau/USB",
+        "causeProbable": "Carte formatrice (Formatter Board) défectueuse ou mémoire flash corrompue",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte formatrice principale Brother HL-L5100DN",
+            "reference": "BRO-HLL5100-FMT",
+            "prixHT": 165.3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-brother-mfc-l5750dw",
+    "categorie": "Imprimante Laser",
+    "marque": "Brother",
+    "modele": "MFC-L5750DW",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Brother+MFC-L5750DW+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 2,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Brother MFC-L5750DW",
+            "reference": "BRO-MFCL575-FUSER-220V",
+            "prixHT": 191.4
+          }
+        ]
+      },
+      {
+        "symptome": "Pages pâles, fond grisé ou points répétés à intervalle régulier sur toute la page",
+        "causeProbable": "Unité tambour photosensible (Drum) en fin de cycle ou rouleau de charge encrassé",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité tambour (Drum Unit) haute capacité MFC-L5750DW",
+            "reference": "BRO-MFCL575-DRUM",
+            "prixHT": 98.6
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF MFC-L5750DW",
+            "reference": "BRO-MFCL575-ADF-KIT",
+            "prixHT": 49.3
+          },
+          {
+            "nom": "Nappe plate scanner CIS MFC-L5750DW",
+            "reference": "BRO-MFCL575-SCAN-FFC",
+            "prixHT": 27.55
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-brother-mfc-l3750cdw",
+    "categorie": "Imprimante Laser",
+    "marque": "Brother",
+    "modele": "MFC-L3750CDW",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Brother+MFC-L3750CDW+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Brother MFC-L3750CDW",
+            "reference": "BRO-MFCL375-FUSER-220V",
+            "prixHT": 158.4
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation MFC-L3750CDW",
+            "reference": "BRO-MFCL375-ROLL-KIT",
+            "prixHT": 29.4
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF MFC-L3750CDW",
+            "reference": "BRO-MFCL375-ADF-KIT",
+            "prixHT": 40.8
+          },
+          {
+            "nom": "Nappe plate scanner CIS MFC-L3750CDW",
+            "reference": "BRO-MFCL375-SCAN-FFC",
+            "prixHT": 22.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-brother-mfc-j5340dw",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Brother",
+    "modele": "MFC-J5340DW",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Brother+MFC-J5340DW+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Brother MFC-J5340DW",
+            "reference": "BRO-MFCJ534-HEAD",
+            "prixHT": 116.1
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Brother (MFC-J5340DW)",
+            "reference": "BRO-MFCJ534-MAINTBOX",
+            "prixHT": 29.03
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Brother MFC-J5340DW",
+            "reference": "BRO-MFCJ534-FEED-ROLL",
+            "prixHT": 29.7
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) MFC-J5340DW",
+            "reference": "BRO-MFCJ534-ENC-STRIP",
+            "prixHT": 20.93
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-brother-mfc-j6540dw",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Brother",
+    "modele": "MFC-J6540DW",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Brother+MFC-J6540DW+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Brother MFC-J6540DW",
+            "reference": "BRO-MFCJ654-HEAD",
+            "prixHT": 116.1
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Brother MFC-J6540DW",
+            "reference": "BRO-MFCJ654-FEED-ROLL",
+            "prixHT": 29.7
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) MFC-J6540DW",
+            "reference": "BRO-MFCJ654-ENC-STRIP",
+            "prixHT": 20.93
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot MFC-J6540DW",
+            "reference": "BRO-MFCJ654-CR-BELT",
+            "prixHT": 24.3
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge MFC-J6540DW",
+            "reference": "BRO-MFCJ654-PUMP-CAP",
+            "prixHT": 56.7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-brother-dcp-j1200w",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Brother",
+    "modele": "DCP-J1200W",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Brother+DCP-J1200W+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Brother (DCP-J1200W)",
+            "reference": "BRO-DCPJ120-MAINTBOX",
+            "prixHT": 21.5
+          }
+        ]
+      },
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Brother DCP-J1200W",
+            "reference": "BRO-DCPJ120-HEAD",
+            "prixHT": 86
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot DCP-J1200W",
+            "reference": "BRO-DCPJ120-CR-BELT",
+            "prixHT": 18
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge DCP-J1200W",
+            "reference": "BRO-DCPJ120-PUMP-CAP",
+            "prixHT": 42
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-brother-mfc-j4340dw",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Brother",
+    "modele": "MFC-J4340DW",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Brother+MFC-J4340DW+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Brother MFC-J4340DW",
+            "reference": "BRO-MFCJ434-HEAD",
+            "prixHT": 116.1
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Brother (MFC-J4340DW)",
+            "reference": "BRO-MFCJ434-MAINTBOX",
+            "prixHT": 29.03
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Brother MFC-J4340DW",
+            "reference": "BRO-MFCJ434-FEED-ROLL",
+            "prixHT": 29.7
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) MFC-J4340DW",
+            "reference": "BRO-MFCJ434-ENC-STRIP",
+            "prixHT": 20.93
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-canon-i-sensys-lbp223dw",
+    "categorie": "Imprimante Laser",
+    "marque": "Canon",
+    "modele": "i-SENSYS LBP223dw",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Canon+i-SENSYS+LBP223dw+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Canon i-SENSYS LBP223dw",
+            "reference": "CAN-ISENSYS-FUSER-220V",
+            "prixHT": 132
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation i-SENSYS LBP223dw",
+            "reference": "CAN-ISENSYS-ROLL-KIT",
+            "prixHT": 24.5
+          }
+        ]
+      },
+      {
+        "symptome": "Pages pâles, fond grisé ou points répétés à intervalle régulier sur toute la page",
+        "causeProbable": "Unité tambour photosensible (Drum) en fin de cycle ou rouleau de charge encrassé",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité tambour (Drum Unit) haute capacité i-SENSYS LBP223dw",
+            "reference": "CAN-ISENSYS-DRUM",
+            "prixHT": 68
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-canon-i-sensys-lbp623cdw",
+    "categorie": "Imprimante Laser",
+    "marque": "Canon",
+    "modele": "i-SENSYS LBP623Cdw",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Canon+i-SENSYS+LBP623Cdw+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Canon i-SENSYS LBP623Cdw",
+            "reference": "CAN-ISENSYS-FUSER-220V",
+            "prixHT": 158.4
+          }
+        ]
+      },
+      {
+        "symptome": "Décalage des couleurs, traînées verticales cyan/magenta ou défaut de transfert",
+        "causeProbable": "Courroie de transfert intermédiaire (ITB) rayée ou racleur de nettoyage saturé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ensemble courroie de transfert (ITB) Canon i-SENSYS LBP623Cdw",
+            "reference": "CAN-ISENSYS-ITB",
+            "prixHT": 158
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation i-SENSYS LBP623Cdw",
+            "reference": "CAN-ISENSYS-ROLL-KIT",
+            "prixHT": 29.4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-canon-i-sensys-mf445dw",
+    "categorie": "Imprimante Laser",
+    "marque": "Canon",
+    "modele": "i-SENSYS MF445dw",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Canon+i-SENSYS+MF445dw+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Canon i-SENSYS MF445dw",
+            "reference": "CAN-ISENSYS-FUSER-220V",
+            "prixHT": 132
+          }
+        ]
+      },
+      {
+        "symptome": "Pages pâles, fond grisé ou points répétés à intervalle régulier sur toute la page",
+        "causeProbable": "Unité tambour photosensible (Drum) en fin de cycle ou rouleau de charge encrassé",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité tambour (Drum Unit) haute capacité i-SENSYS MF445dw",
+            "reference": "CAN-ISENSYS-DRUM",
+            "prixHT": 68
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF i-SENSYS MF445dw",
+            "reference": "CAN-ISENSYS-ADF-KIT",
+            "prixHT": 34
+          },
+          {
+            "nom": "Nappe plate scanner CIS i-SENSYS MF445dw",
+            "reference": "CAN-ISENSYS-SCAN-FFC",
+            "prixHT": 19
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-canon-i-sensys-mf643cdw",
+    "categorie": "Imprimante Laser",
+    "marque": "Canon",
+    "modele": "i-SENSYS MF643Cdw",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Canon+i-SENSYS+MF643Cdw+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Canon i-SENSYS MF643Cdw",
+            "reference": "CAN-ISENSYS-FUSER-220V",
+            "prixHT": 158.4
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation i-SENSYS MF643Cdw",
+            "reference": "CAN-ISENSYS-ROLL-KIT",
+            "prixHT": 29.4
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF i-SENSYS MF643Cdw",
+            "reference": "CAN-ISENSYS-ADF-KIT",
+            "prixHT": 40.8
+          },
+          {
+            "nom": "Nappe plate scanner CIS i-SENSYS MF643Cdw",
+            "reference": "CAN-ISENSYS-SCAN-FFC",
+            "prixHT": 22.8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-canon-i-sensys-mf744cdw",
+    "categorie": "Imprimante Laser",
+    "marque": "Canon",
+    "modele": "i-SENSYS MF744Cdw",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Canon+i-SENSYS+MF744Cdw+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 2,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Canon i-SENSYS MF744Cdw",
+            "reference": "CAN-ISENSYS-FUSER-220V",
+            "prixHT": 229.68
+          }
+        ]
+      },
+      {
+        "symptome": "Décalage des couleurs, traînées verticales cyan/magenta ou défaut de transfert",
+        "causeProbable": "Courroie de transfert intermédiaire (ITB) rayée ou racleur de nettoyage saturé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ensemble courroie de transfert (ITB) Canon i-SENSYS MF744Cdw",
+            "reference": "CAN-ISENSYS-ITB",
+            "prixHT": 205.4
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF i-SENSYS MF744Cdw",
+            "reference": "CAN-ISENSYS-ADF-KIT",
+            "prixHT": 59.16
+          },
+          {
+            "nom": "Nappe plate scanner CIS i-SENSYS MF744Cdw",
+            "reference": "CAN-ISENSYS-SCAN-FFC",
+            "prixHT": 33.06
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-canon-maxify-gx7050",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Canon",
+    "modele": "MAXIFY GX7050",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Canon+MAXIFY+GX7050+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Canon MAXIFY GX7050",
+            "reference": "CAN-MAXIFYG-HEAD",
+            "prixHT": 116.1
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Canon (MAXIFY GX7050)",
+            "reference": "CAN-MAXIFYG-MAINTBOX",
+            "prixHT": 29.03
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Canon MAXIFY GX7050",
+            "reference": "CAN-MAXIFYG-FEED-ROLL",
+            "prixHT": 29.7
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) MAXIFY GX7050",
+            "reference": "CAN-MAXIFYG-ENC-STRIP",
+            "prixHT": 20.93
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-canon-maxify-mb5150",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Canon",
+    "modele": "MAXIFY MB5150",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Canon+MAXIFY+MB5150+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Canon MAXIFY MB5150",
+            "reference": "CAN-MAXIFYM-HEAD",
+            "prixHT": 116.1
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Canon MAXIFY MB5150",
+            "reference": "CAN-MAXIFYM-FEED-ROLL",
+            "prixHT": 29.7
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) MAXIFY MB5150",
+            "reference": "CAN-MAXIFYM-ENC-STRIP",
+            "prixHT": 20.93
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot MAXIFY MB5150",
+            "reference": "CAN-MAXIFYM-CR-BELT",
+            "prixHT": 24.3
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge MAXIFY MB5150",
+            "reference": "CAN-MAXIFYM-PUMP-CAP",
+            "prixHT": 56.7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-canon-pixma-g3560",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Canon",
+    "modele": "PIXMA G3560",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Canon+PIXMA+G3560+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Canon (PIXMA G3560)",
+            "reference": "CAN-PIXMAG3-MAINTBOX",
+            "prixHT": 24.73
+          }
+        ]
+      },
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Canon PIXMA G3560",
+            "reference": "CAN-PIXMAG3-HEAD",
+            "prixHT": 98.9
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot PIXMA G3560",
+            "reference": "CAN-PIXMAG3-CR-BELT",
+            "prixHT": 20.7
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge PIXMA G3560",
+            "reference": "CAN-PIXMAG3-PUMP-CAP",
+            "prixHT": 48.3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-canon-pixma-ts6350a",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Canon",
+    "modele": "PIXMA TS6350a",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Canon+PIXMA+TS6350a+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Canon PIXMA TS6350a",
+            "reference": "CAN-PIXMATS-HEAD",
+            "prixHT": 86
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Canon (PIXMA TS6350a)",
+            "reference": "CAN-PIXMATS-MAINTBOX",
+            "prixHT": 21.5
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Canon PIXMA TS6350a",
+            "reference": "CAN-PIXMATS-FEED-ROLL",
+            "prixHT": 22
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) PIXMA TS6350a",
+            "reference": "CAN-PIXMATS-ENC-STRIP",
+            "prixHT": 15.5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-canon-pixma-tr8650a",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Canon",
+    "modele": "PIXMA TR8650a",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Canon+PIXMA+TR8650a+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Canon PIXMA TR8650a",
+            "reference": "CAN-PIXMATR-HEAD",
+            "prixHT": 86
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Canon PIXMA TR8650a",
+            "reference": "CAN-PIXMATR-FEED-ROLL",
+            "prixHT": 22
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) PIXMA TR8650a",
+            "reference": "CAN-PIXMATR-ENC-STRIP",
+            "prixHT": 15.5
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot PIXMA TR8650a",
+            "reference": "CAN-PIXMATR-CR-BELT",
+            "prixHT": 18
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge PIXMA TR8650a",
+            "reference": "CAN-PIXMATR-PUMP-CAP",
+            "prixHT": 42
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-epson-et4850",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Epson",
+    "modele": "EcoTank ET-4850",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Epson+EcoTank+ET-4850+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Epson (EcoTank ET-4850)",
+            "reference": "EPS-ECOTANK-MAINTBOX",
+            "prixHT": 24.73
+          }
+        ]
+      },
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Epson EcoTank ET-4850",
+            "reference": "EPS-ECOTANK-HEAD",
+            "prixHT": 98.9
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot EcoTank ET-4850",
+            "reference": "EPS-ECOTANK-CR-BELT",
+            "prixHT": 20.7
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge EcoTank ET-4850",
+            "reference": "EPS-ECOTANK-PUMP-CAP",
+            "prixHT": 48.3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-epson-ecotank-et-2850",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Epson",
+    "modele": "EcoTank ET-2850",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Epson+EcoTank+ET-2850+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Epson EcoTank ET-2850",
+            "reference": "EPS-ECOTANK-HEAD",
+            "prixHT": 98.9
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Epson (EcoTank ET-2850)",
+            "reference": "EPS-ECOTANK-MAINTBOX",
+            "prixHT": 24.73
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Epson EcoTank ET-2850",
+            "reference": "EPS-ECOTANK-FEED-ROLL",
+            "prixHT": 25.3
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) EcoTank ET-2850",
+            "reference": "EPS-ECOTANK-ENC-STRIP",
+            "prixHT": 17.83
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-epson-ecotank-et-3850",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Epson",
+    "modele": "EcoTank ET-3850",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Epson+EcoTank+ET-3850+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Epson EcoTank ET-3850",
+            "reference": "EPS-ECOTANK-HEAD",
+            "prixHT": 98.9
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Epson EcoTank ET-3850",
+            "reference": "EPS-ECOTANK-FEED-ROLL",
+            "prixHT": 25.3
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) EcoTank ET-3850",
+            "reference": "EPS-ECOTANK-ENC-STRIP",
+            "prixHT": 17.83
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot EcoTank ET-3850",
+            "reference": "EPS-ECOTANK-CR-BELT",
+            "prixHT": 20.7
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge EcoTank ET-3850",
+            "reference": "EPS-ECOTANK-PUMP-CAP",
+            "prixHT": 48.3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-epson-ecotank-et-5850",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Epson",
+    "modele": "EcoTank ET-5850",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Epson+EcoTank+ET-5850+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Epson (EcoTank ET-5850)",
+            "reference": "EPS-ECOTANK-MAINTBOX",
+            "prixHT": 29.03
+          }
+        ]
+      },
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Epson EcoTank ET-5850",
+            "reference": "EPS-ECOTANK-HEAD",
+            "prixHT": 116.1
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot EcoTank ET-5850",
+            "reference": "EPS-ECOTANK-CR-BELT",
+            "prixHT": 24.3
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge EcoTank ET-5850",
+            "reference": "EPS-ECOTANK-PUMP-CAP",
+            "prixHT": 56.7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-epson-ecotank-et-15000",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Epson",
+    "modele": "EcoTank ET-15000",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Epson+EcoTank+ET-15000+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Epson EcoTank ET-15000",
+            "reference": "EPS-ECOTANK-HEAD",
+            "prixHT": 116.1
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Epson (EcoTank ET-15000)",
+            "reference": "EPS-ECOTANK-MAINTBOX",
+            "prixHT": 29.03
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Epson EcoTank ET-15000",
+            "reference": "EPS-ECOTANK-FEED-ROLL",
+            "prixHT": 29.7
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) EcoTank ET-15000",
+            "reference": "EPS-ECOTANK-ENC-STRIP",
+            "prixHT": 20.93
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-epson-workforce-pro-wf-c5790dwf",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Epson",
+    "modele": "WorkForce Pro WF-C5790DWF",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Epson+WorkForce+Pro+WF-C5790DWF+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Epson WorkForce Pro WF-C5790DWF",
+            "reference": "EPS-WORKFOR-HEAD",
+            "prixHT": 116.1
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Epson WorkForce Pro WF-C5790DWF",
+            "reference": "EPS-WORKFOR-FEED-ROLL",
+            "prixHT": 29.7
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) WorkForce Pro WF-C5790DWF",
+            "reference": "EPS-WORKFOR-ENC-STRIP",
+            "prixHT": 20.93
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot WorkForce Pro WF-C5790DWF",
+            "reference": "EPS-WORKFOR-CR-BELT",
+            "prixHT": 24.3
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge WorkForce Pro WF-C5790DWF",
+            "reference": "EPS-WORKFOR-PUMP-CAP",
+            "prixHT": 56.7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-epson-workforce-pro-wf-c5890dwf",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Epson",
+    "modele": "WorkForce Pro WF-C5890DWF",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Epson+WorkForce+Pro+WF-C5890DWF+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Epson (WorkForce Pro WF-C5890DWF)",
+            "reference": "EPS-WORKFOR-MAINTBOX",
+            "prixHT": 29.03
+          }
+        ]
+      },
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Epson WorkForce Pro WF-C5890DWF",
+            "reference": "EPS-WORKFOR-HEAD",
+            "prixHT": 116.1
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot WorkForce Pro WF-C5890DWF",
+            "reference": "EPS-WORKFOR-CR-BELT",
+            "prixHT": 24.3
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge WorkForce Pro WF-C5890DWF",
+            "reference": "EPS-WORKFOR-PUMP-CAP",
+            "prixHT": 56.7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-epson-workforce-pro-wf-4820dwf",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Epson",
+    "modele": "WorkForce Pro WF-4820DWF",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Epson+WorkForce+Pro+WF-4820DWF+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Epson WorkForce Pro WF-4820DWF",
+            "reference": "EPS-WORKFOR-HEAD",
+            "prixHT": 116.1
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Epson (WorkForce Pro WF-4820DWF)",
+            "reference": "EPS-WORKFOR-MAINTBOX",
+            "prixHT": 29.03
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Epson WorkForce Pro WF-4820DWF",
+            "reference": "EPS-WORKFOR-FEED-ROLL",
+            "prixHT": 29.7
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) WorkForce Pro WF-4820DWF",
+            "reference": "EPS-WORKFOR-ENC-STRIP",
+            "prixHT": 20.93
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-epson-expression-home-xp-4200",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Epson",
+    "modele": "Expression Home XP-4200",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Epson+Expression+Home+XP-4200+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Epson Expression Home XP-4200",
+            "reference": "EPS-EXPRESS-HEAD",
+            "prixHT": 86
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Feuilles entraînées de travers, bourrage cassette ou bruit de claquement à la prise papier",
+        "causeProbable": "Galet d'entraînement papier encrassé/usé ou bande encodeur optique tachée d'encre",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet d'entraînement papier Epson Expression Home XP-4200",
+            "reference": "EPS-EXPRESS-FEED-ROLL",
+            "prixHT": 22
+          },
+          {
+            "nom": "Bande encodeur optique chariot (Encoder Strip) Expression Home XP-4200",
+            "reference": "EPS-EXPRESS-ENC-STRIP",
+            "prixHT": 15.5
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot Expression Home XP-4200",
+            "reference": "EPS-EXPRESS-CR-BELT",
+            "prixHT": 18
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge Expression Home XP-4200",
+            "reference": "EPS-EXPRESS-PUMP-CAP",
+            "prixHT": 42
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-epson-workforce-wf-2950dwf",
+    "categorie": "Imprimante Jet d'encre",
+    "marque": "Epson",
+    "modele": "WorkForce WF-2950DWF",
+    "imageUrl": "assets/img/printer-inkjet.svg",
+    "lienNotice": "https://www.google.com/search?q=Epson+WorkForce+WF-2950DWF+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1,
+    "pannesFrequentes": [
+      {
+        "symptome": "Message d'erreur : Boîte de maintenance pleine / tampon absorbeur d'encre saturé",
+        "causeProbable": "Récupérateur d'encre usagée arrivé à saturation (puce compteur à 100 % ou feutres gorgés)",
+        "piecesRecommandees": [
+          {
+            "nom": "Boîte de maintenance / absorbeur d'encre usagée Epson (WorkForce WF-2950DWF)",
+            "reference": "EPS-WORKFOR-MAINTBOX",
+            "prixHT": 21.5
+          }
+        ]
+      },
+      {
+        "symptome": "Bandes blanches, couleurs manquantes ou buses bouchées malgré plusieurs nettoyages",
+        "causeProbable": "Tête d'impression obstruée par de l'encre séchée ou présence d'air dans le circuit d'alimentation",
+        "piecesRecommandees": [
+          {
+            "nom": "Tête d'impression complète Epson WorkForce WF-2950DWF",
+            "reference": "EPS-WORKFOR-HEAD",
+            "prixHT": 86
+          },
+          {
+            "nom": "Solution de débouchage et kit de purge circuits d'encre",
+            "reference": "CONS-FLUSH-INK",
+            "prixHT": 14
+          }
+        ]
+      },
+      {
+        "symptome": "Erreur chariot bloqué, claquement mécanique brutal ou cartouches non reconnues",
+        "causeProbable": "Courroie de chariot détendue, capteur de contact oxydé ou station de purge bloquée",
+        "piecesRecommandees": [
+          {
+            "nom": "Courroie crantée d'entraînement chariot WorkForce WF-2950DWF",
+            "reference": "EPS-WORKFOR-CR-BELT",
+            "prixHT": 18
+          },
+          {
+            "nom": "Station de nettoyage / pompe de purge WorkForce WF-2950DWF",
+            "reference": "EPS-WORKFOR-PUMP-CAP",
+            "prixHT": 42
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lexmark-ms431dn",
+    "categorie": "Imprimante Laser",
+    "marque": "Lexmark",
+    "modele": "MS431dn",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Lexmark+MS431dn+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.5,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Lexmark MS431dn",
+            "reference": "LEX-MS431DN-FUSER-220V",
+            "prixHT": 191.4
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation MS431dn",
+            "reference": "LEX-MS431DN-ROLL-KIT",
+            "prixHT": 35.53
+          }
+        ]
+      },
+      {
+        "symptome": "Pages pâles, fond grisé ou points répétés à intervalle régulier sur toute la page",
+        "causeProbable": "Unité tambour photosensible (Drum) en fin de cycle ou rouleau de charge encrassé",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité tambour (Drum Unit) haute capacité MS431dn",
+            "reference": "LEX-MS431DN-DRUM",
+            "prixHT": 98.6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lexmark-ms521dn",
+    "categorie": "Imprimante Laser",
+    "marque": "Lexmark",
+    "modele": "MS521dn",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Lexmark+MS521dn+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Lexmark MS521dn",
+            "reference": "LEX-MS521DN-FUSER-220V",
+            "prixHT": 191.4
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation MS521dn",
+            "reference": "LEX-MS521DN-ROLL-KIT",
+            "prixHT": 35.53
+          }
+        ]
+      },
+      {
+        "symptome": "Blocage à l'initialisation, code erreur système ou perte complète réseau/USB",
+        "causeProbable": "Carte formatrice (Formatter Board) défectueuse ou mémoire flash corrompue",
+        "piecesRecommandees": [
+          {
+            "nom": "Carte formatrice principale Lexmark MS521dn",
+            "reference": "LEX-MS521DN-FMT",
+            "prixHT": 165.3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lexmark-mx431adn",
+    "categorie": "Imprimante Laser",
+    "marque": "Lexmark",
+    "modele": "MX431adn",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Lexmark+MX431adn+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Lexmark MX431adn",
+            "reference": "LEX-MX431AD-FUSER-220V",
+            "prixHT": 191.4
+          }
+        ]
+      },
+      {
+        "symptome": "Pages pâles, fond grisé ou points répétés à intervalle régulier sur toute la page",
+        "causeProbable": "Unité tambour photosensible (Drum) en fin de cycle ou rouleau de charge encrassé",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité tambour (Drum Unit) haute capacité MX431adn",
+            "reference": "LEX-MX431AD-DRUM",
+            "prixHT": 98.6
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF MX431adn",
+            "reference": "LEX-MX431AD-ADF-KIT",
+            "prixHT": 49.3
+          },
+          {
+            "nom": "Nappe plate scanner CIS MX431adn",
+            "reference": "LEX-MX431AD-SCAN-FFC",
+            "prixHT": 27.55
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lexmark-mx521ade",
+    "categorie": "Imprimante Laser",
+    "marque": "Lexmark",
+    "modele": "MX521ade",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Lexmark+MX521ade+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 2,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Lexmark MX521ade",
+            "reference": "LEX-MX521AD-FUSER-220V",
+            "prixHT": 191.4
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation MX521ade",
+            "reference": "LEX-MX521AD-ROLL-KIT",
+            "prixHT": 35.53
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF MX521ade",
+            "reference": "LEX-MX521AD-ADF-KIT",
+            "prixHT": 49.3
+          },
+          {
+            "nom": "Nappe plate scanner CIS MX521ade",
+            "reference": "LEX-MX521AD-SCAN-FFC",
+            "prixHT": 27.55
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lexmark-cx431adw",
+    "categorie": "Imprimante Laser",
+    "marque": "Lexmark",
+    "modele": "CX431adw",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Lexmark+CX431adw+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 2,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Lexmark CX431adw",
+            "reference": "LEX-CX431AD-FUSER-220V",
+            "prixHT": 229.68
+          }
+        ]
+      },
+      {
+        "symptome": "Décalage des couleurs, traînées verticales cyan/magenta ou défaut de transfert",
+        "causeProbable": "Courroie de transfert intermédiaire (ITB) rayée ou racleur de nettoyage saturé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ensemble courroie de transfert (ITB) Lexmark CX431adw",
+            "reference": "LEX-CX431AD-ITB",
+            "prixHT": 205.4
+          }
+        ]
+      },
+      {
+        "symptome": "Ligne noire continue en numérisation/copie ou chargeur ADF bloqué",
+        "causeProbable": "Nappe plate du module scanner CIS coupée ou kit galets chargeur ADF usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galets de séparation chargeur ADF CX431adw",
+            "reference": "LEX-CX431AD-ADF-KIT",
+            "prixHT": 59.16
+          },
+          {
+            "nom": "Nappe plate scanner CIS CX431adw",
+            "reference": "LEX-CX431AD-SCAN-FFC",
+            "prixHT": 33.06
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lexmark-cs431dw",
+    "categorie": "Imprimante Laser",
+    "marque": "Lexmark",
+    "modele": "CS431dw",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Lexmark+CS431dw+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.75,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Lexmark CS431dw",
+            "reference": "LEX-CS431DW-FUSER-220V",
+            "prixHT": 229.68
+          }
+        ]
+      },
+      {
+        "symptome": "Décalage des couleurs, traînées verticales cyan/magenta ou défaut de transfert",
+        "causeProbable": "Courroie de transfert intermédiaire (ITB) rayée ou racleur de nettoyage saturé",
+        "piecesRecommandees": [
+          {
+            "nom": "Ensemble courroie de transfert (ITB) Lexmark CS431dw",
+            "reference": "LEX-CS431DW-ITB",
+            "prixHT": 205.4
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation CS431dw",
+            "reference": "LEX-CS431DW-ROLL-KIT",
+            "prixHT": 42.63
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cat-lexmark-b2236dw",
+    "categorie": "Imprimante Laser",
+    "marque": "Lexmark",
+    "modele": "B2236dw",
+    "imageUrl": "assets/img/printer-laser.svg",
+    "lienNotice": "https://www.google.com/search?q=Lexmark+B2236dw+Service+Manual+filetype%3Apdf",
+    "tempsMainOeuvreEstime": 1.25,
+    "pannesFrequentes": [
+      {
+        "symptome": "Bourrage papier récurrent en sortie, traces noires ou toner qui s'efface au doigt",
+        "causeProbable": "Film chauffant (fuser) déchiré, rouleau presseur pelé ou thermistance de l'unité de fusion HS",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité de fusion complète 220V Lexmark B2236dw",
+            "reference": "LEX-B2236DW-FUSER-220V",
+            "prixHT": 132
+          }
+        ]
+      },
+      {
+        "symptome": "Le papier ne monte plus depuis le bac principal ou prise de plusieurs feuilles à la fois",
+        "causeProbable": "Galet de prise papier (pickup roller) lisse et patin de séparation usé",
+        "piecesRecommandees": [
+          {
+            "nom": "Kit galet de prise papier + patin séparation B2236dw",
+            "reference": "LEX-B2236DW-ROLL-KIT",
+            "prixHT": 24.5
+          }
+        ]
+      },
+      {
+        "symptome": "Pages pâles, fond grisé ou points répétés à intervalle régulier sur toute la page",
+        "causeProbable": "Unité tambour photosensible (Drum) en fin de cycle ou rouleau de charge encrassé",
+        "piecesRecommandees": [
+          {
+            "nom": "Unité tambour (Drum Unit) haute capacité B2236dw",
+            "reference": "LEX-B2236DW-DRUM",
+            "prixHT": 68
+          }
+        ]
+      }
+    ]
+  }
+]
